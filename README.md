@@ -26,7 +26,7 @@ Code is organized in layers (see the wiki [Package architecture](https://github.
 | Products | `operators/products/` | Two-hadron, dibaryon, tribaryon, tetraquark engines |
 | Channels | `operators/channels/` | Thin recipes (e.g. Nπ with CG + default shells) |
 
-# Two-hadron products
+# Two hadron products
 
 ```text
 O_AB(P) = sum_{p_A + p_B = P} sum_c c_iso^{(c)} O_A^{(c)}(p_A) O_B^{(c)}(p_B)
@@ -36,7 +36,7 @@ O_AB(P) = sum_{p_A + p_B = P} sum_c c_iso^{(c)} O_A^{(c)}(p_A) O_B^{(c)}(p_B)
 - Nπ channel: `operators/channels/nucleon_pion.py`
 - Examples: `examples/multi-hadron/nucleon_pion_rest.py`, `nucleon_pion_moving.py`
 
-To add another channel (e.g. ππ), feed different single-hadron builders and CG weights into `TwoHadronProduct`.
+To add another channel (e.g. ππ), feed different single hadron builders and CG weights into `TwoHadronProduct`.
 
 # Docs
 
